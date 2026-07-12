@@ -1,0 +1,37 @@
+name: mocap
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.0.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/slide1/
+    - assets/slide2/
+    - assets/slide3/
+    - assets/slide4/
+    - assets/slide5/
+    - assets/slide6/
+    - assets/slide7/
+    - assets/slide8/
+    - assets/slide9/
+    - assets/slide10/
+    - assets/slide11/
+    - assets/slide12/
+    - assets/slide13/
+    - assets/slide14/
+    - assets/slide15/
+    - assets/slide16/

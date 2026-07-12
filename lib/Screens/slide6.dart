@@ -21,7 +21,7 @@ class Slide6Screen extends StatelessWidget {
         clipBehavior: Clip.hardEdge,
         children: [
 
-          // ── Frame6 (left side) ──
+          //Frame6
           Positioned(
             top: sy(460.8),
             left: sx(10),
@@ -33,7 +33,7 @@ class Slide6Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Headline ──
+          //title
           Positioned(
             top: sy(366),
             left: sx(281),
@@ -45,7 +45,7 @@ class Slide6Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Sofa6 ──
+          //Sofa6
           Positioned(
             top: sy(784),
             left: sx(673),
@@ -57,7 +57,7 @@ class Slide6Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Horizontal line ──
+          //line
           Positioned(
             top: sy(1044),
             left: sx(571),

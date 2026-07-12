@@ -21,7 +21,7 @@ class Slide4Screen extends StatelessWidget {
         clipBehavior: Clip.hardEdge,
         children: [
 
-          // ── Lamp4 (top center) ──
+          //Lamp4
           Positioned(
             top: sy(-21),
             left: sx(617),
@@ -33,7 +33,7 @@ class Slide4Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Clock4 (top right) ──
+          //Clock4
           Positioned(
             top: sy(73),
             left: sx(1724),
@@ -45,7 +45,7 @@ class Slide4Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Headline ──
+          //title
           Positioned(
             top: sy(218),
             left: sx(487),
@@ -57,7 +57,7 @@ class Slide4Screen extends StatelessWidget {
             ),
           ),
 
-          // ── TV4 (center) ──
+          //TV4
           Positioned(
             top: sy(477),
             left: sx(578),
@@ -69,7 +69,7 @@ class Slide4Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Frame4 (right side) ──
+          //Frame4
           Positioned(
             top: sy(414),
             left: sx(1349),
@@ -81,7 +81,7 @@ class Slide4Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Sofa4 (right bottom) ──
+          //Sofa4
           Positioned(
             top: sy(750),
             left: sx(1228),
@@ -93,7 +93,7 @@ class Slide4Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Horizontal line 1 ──
+          //line1
           Positioned(
             top: sy(896),
             left: 0,
@@ -104,7 +104,7 @@ class Slide4Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Horizontal line 2 ──
+          //line2
           Positioned(
             top: sy(1044),
             left: sx(571),

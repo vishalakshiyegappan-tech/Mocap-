@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-
 class Slide10Screen extends StatelessWidget {
   const Slide10Screen({super.key});
 
@@ -21,7 +20,7 @@ class Slide10Screen extends StatelessWidget {
         clipBehavior: Clip.hardEdge,
         children: [
 
-          // ── Clock10 (top left) ──
+          //Clock10
           Positioned(
             top: sy(74.86),
             left: sx(119),
@@ -33,7 +32,7 @@ class Slide10Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Tip10 (top center illustration) ──
+          //Tip10
           Positioned(
             top: sy(-58.07),
             left: sx(374),
@@ -45,7 +44,7 @@ class Slide10Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Headline ──
+          //title
           Positioned(
             top: sy(505),
             left: sx(365),
@@ -69,7 +68,7 @@ class Slide10Screen extends StatelessWidget {
           ),
 
 
-          // ── Horizontal line ──
+          //line
           Positioned(
             top: sy(896),
             left: 0,

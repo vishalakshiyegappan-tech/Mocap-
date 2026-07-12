@@ -21,7 +21,7 @@ class Slide2Screen extends StatelessWidget {
         clipBehavior: Clip.hardEdge,
         children: [
 
-          // ── Window2 (right arch) ──
+          //Window2
           Positioned(
             top: sy(2),
             right: 0,
@@ -33,7 +33,7 @@ class Slide2Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Roof ──
+          //Roof
           Positioned(
             top: sy(-32),
             left: sx(648),
@@ -45,7 +45,7 @@ class Slide2Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Clock2 ──
+          //Clock2
           Positioned(
             top: sy(225),
             left: sx(97),
@@ -57,7 +57,7 @@ class Slide2Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Books2 ──
+          //Books2
           Positioned(
             top: sy(473),
             left: sx(0),
@@ -69,7 +69,7 @@ class Slide2Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Headline ──
+          //title
           Positioned(
             top: sy(121),
             left: sx(327),
@@ -81,7 +81,7 @@ class Slide2Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Subtitle ──
+          //Subtitle
           Positioned(
             top: sy(243),
             left: sx(513),
@@ -93,7 +93,7 @@ class Slide2Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Device (placed first) ──
+          //Device
           Positioned(
             top: sy(380),
             left: sx(550),
@@ -105,7 +105,7 @@ class Slide2Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Man2 ──
+          //Man2
           Positioned(
             top: sy(685),
             left: sx(-12),
@@ -117,7 +117,7 @@ class Slide2Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Plant2 ──
+          //Plant
           Positioned(
             top: sy(600),
             right: 0,
@@ -129,7 +129,7 @@ class Slide2Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Bottom line ──
+          //line
           Positioned(
             top: sy(982),
             left: 0,

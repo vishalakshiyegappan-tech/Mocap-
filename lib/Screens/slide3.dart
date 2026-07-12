@@ -21,7 +21,7 @@ class Slide3Screen extends StatelessWidget {
         clipBehavior: Clip.hardEdge,
         children: [
 
-          // ── Window3 (left) ──
+          //Window
           Positioned(
             top: sy(21),
             left: sx(-72),
@@ -33,7 +33,7 @@ class Slide3Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Lamp3 (top center) ──
+          //Lamp3
           Positioned(
             top: sy(40),
             left: sx(360),
@@ -45,7 +45,7 @@ class Slide3Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Shelf3 (top right) ──
+          //Shelf3
           Positioned(
             top: sy(133),
             left: sx(1456),
@@ -57,7 +57,7 @@ class Slide3Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Clock3 (top right) ──
+          //Clock3
           Positioned(
             top: sy(27),
             left: sx(1756),
@@ -69,7 +69,7 @@ class Slide3Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Headline "Connect" ──
+          //title
           Positioned(
             top: sy(220),
             left: sx(624),
@@ -81,7 +81,7 @@ class Slide3Screen extends StatelessWidget {
             ),
           ),
 
-          // ── TV3 (center bottom) ──
+          //TV3
           Positioned(
             top: sy(414),
             left: sx(480),
@@ -93,7 +93,7 @@ class Slide3Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Horizontal line ──
+          //line
           Positioned(
             top: sy(964),
             left: 0,

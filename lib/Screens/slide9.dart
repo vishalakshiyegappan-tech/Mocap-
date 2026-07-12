@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-
 class Slide9Screen extends StatelessWidget {
   const Slide9Screen({super.key});
 
@@ -21,7 +20,7 @@ class Slide9Screen extends StatelessWidget {
         clipBehavior: Clip.hardEdge,
         children: [
 
-          // ── Wall9 (top right) ──
+          //Wall9
           Positioned(
             top: sy(14),
             left: sx(1550),
@@ -33,7 +32,7 @@ class Slide9Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Frame9 (left side) ──
+          //Frame9
           Positioned(
             top: sy(460.8),
             left: sx(10),
@@ -45,7 +44,7 @@ class Slide9Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Tip9 (speech bubble) ──
+          //Tip9
           Positioned(
             top: sy(111),
             left: sx(826),
@@ -57,7 +56,7 @@ class Slide9Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Headline ──
+          //title
           Positioned(
             top: sy(360),
             left: sx(509),
@@ -69,7 +68,7 @@ class Slide9Screen extends StatelessWidget {
             ),
           ),
 
-          // ── TV9 (bottom center) ──
+          //TV9
           Positioned(
             top: sy(706),
             left: sx(648),
@@ -81,7 +80,7 @@ class Slide9Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Horizontal line 1 ──
+          //line1 ──
           Positioned(
             top: sy(896),
             left: 0,
@@ -92,7 +91,7 @@ class Slide9Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Horizontal line 2 ──
+          //line 2
           Positioned(
             top: sy(1044),
             left: sx(571),

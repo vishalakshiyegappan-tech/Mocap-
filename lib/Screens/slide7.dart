@@ -21,7 +21,7 @@ class Slide7Screen extends StatelessWidget {
         clipBehavior: Clip.hardEdge,
         children: [
 
-          // ── Clock7 (top left) ──
+          //Clock7
           Positioned(
             top: sy(74.86),
             left: sx(119),
@@ -33,7 +33,7 @@ class Slide7Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Tip7 (speech bubble) ──
+          //Tip7
           Positioned(
             top: sy(175),
             left: sx(826),
@@ -45,7 +45,7 @@ class Slide7Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Headline ──
+          //title
           Positioned(
             top: sy(424),
             left: sx(490),
@@ -57,7 +57,7 @@ class Slide7Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Sofa7 ──
+          //Sofa7
           Positioned(
             top: sy(700),
             left: sx(559),

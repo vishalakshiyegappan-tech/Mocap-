@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-
 class Slide16Screen extends StatelessWidget {
   const Slide16Screen({super.key});
 
@@ -21,7 +20,7 @@ class Slide16Screen extends StatelessWidget {
         clipBehavior: Clip.hardEdge,
         children: [
 
-          // ── Headline ──
+          //Headline
           Positioned(
             top: sy(342),
             left: sx(450),
@@ -33,7 +32,7 @@ class Slide16Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Continue Button ──
+          //Continue Button
           Positioned(
             top: sy(707),
             left: sx(843),

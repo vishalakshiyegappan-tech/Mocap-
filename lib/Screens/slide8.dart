@@ -21,7 +21,7 @@ class Slide8Screen extends StatelessWidget {
         clipBehavior: Clip.hardEdge,
         children: [
 
-          // ── Tip8 (speech bubble top center) ──
+          //Tip8
           Positioned(
             top: sy(111),
             left: sx(826),
@@ -33,7 +33,7 @@ class Slide8Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Headline ──
+          //title
           Positioned(
             top: sy(360),
             left: sx(446),
@@ -45,7 +45,7 @@ class Slide8Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Dress8 (bottom center) ──
+          //Dress8
           Positioned(
             bottom: 0,
             left: 10,

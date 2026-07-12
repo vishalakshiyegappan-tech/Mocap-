@@ -21,7 +21,7 @@ class Slide14Screen extends StatelessWidget {
         clipBehavior: Clip.hardEdge,
         children: [
 
-          // ── System14 (full background illustration) ──
+          //System14
           Positioned(
             top: sy(110),
             left: sx(10),
@@ -34,7 +34,7 @@ class Slide14Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Clock14 (top right) ──
+          //Clock14
           Positioned(
             top: sy(42.7),
             left: sx(1766.9),

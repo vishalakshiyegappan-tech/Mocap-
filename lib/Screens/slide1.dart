@@ -34,19 +34,18 @@ class Slide1Screen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // Figma frame: 1920 x 1080
-    // We scale everything proportionally to the device screen
+
     final screenW = MediaQuery.of(context).size.width;
     final screenH = MediaQuery.of(context).size.height;
 
     const figmaW = 1920.0;
     const figmaH = 1080.0;
 
-    // Scale factors
+
     final scaleX = screenW / figmaW;
     final scaleY = screenH / figmaH;
 
-    // Helper to scale values
+    //scale values
     double sx(double val) => val * scaleX;
     double sy(double val) => val * scaleY;
 
@@ -56,7 +55,7 @@ class Slide1Screen extends StatelessWidget {
       child: Stack(
         children: [
 
-          // ── Window / Arch (left, partially off screen) ──
+          //Window
           Positioned(
             top: sy(332),
             left: sx(-191),
@@ -68,7 +67,7 @@ class Slide1Screen extends StatelessWidget {
             ),
           ),
 
-          // ── TV (bottom left, on floor) ──
+          //TV
           Positioned(
             top: sy(557),
             left: sx(-44),
@@ -80,7 +79,7 @@ class Slide1Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Lamp (top center) ──
+          //Lamp
           Positioned(
             top: sy(-385),
             left: sx(811),
@@ -92,7 +91,7 @@ class Slide1Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Clock (top right) ──
+          //Clock
           Positioned(
             top: sy(133),
             left: sx(1598),
@@ -104,7 +103,7 @@ class Slide1Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Shelf / Books (right area) ──
+          //Shelf
           Positioned(
             top: sy(276),
             left: sx(1374),
@@ -116,7 +115,7 @@ class Slide1Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Plant (far right, on floor) ──
+          //Plant
           Positioned(
             top: sy(649),
             left: sx(1736),
@@ -128,7 +127,7 @@ class Slide1Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Horizontal Floor Line ──
+          //Line
           Positioned(
             top: sy(831),
             left: 0,
@@ -139,7 +138,7 @@ class Slide1Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Headline "let's Get Started" ──
+          //Title
           Positioned(
             top: sy(452),
             left: sx(465),
@@ -151,7 +150,7 @@ class Slide1Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Subtitle "Press and hold..." ──
+          //Subtitle
           Positioned(
             top: sy(599),
             left: sx(470),
@@ -163,7 +162,7 @@ class Slide1Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Cat + Shadow (bottom center-right) ──
+          //Cat
           Positioned(
             top: sy(941),
             left: sx(955),

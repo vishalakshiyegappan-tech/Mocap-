@@ -22,7 +22,7 @@ class Slide5Screen extends StatelessWidget {
         children: [
 
 
-          // ── TV5 (big background) ──
+          //TV5
           Positioned(
             top: sy(146),
             left: sx(160),
@@ -34,7 +34,7 @@ class Slide5Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Plant5 ──
+          //Plant5
           Positioned(
             top: sy(395.55),
             left: sx(217.15),
@@ -46,7 +46,7 @@ class Slide5Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Center text ──
+          //text
           Positioned(
             top: sy(374.83),
             left: sx(495),
@@ -58,7 +58,7 @@ class Slide5Screen extends StatelessWidget {
             ),
           ),
 
-          // ── Subtitle ──
+          //Subtitle
           Positioned(
             top: sy(556.44),
             left: sx(568),
